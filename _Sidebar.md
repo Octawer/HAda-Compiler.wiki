@@ -1,1 +1,0 @@
-Enumciado de la práctica
